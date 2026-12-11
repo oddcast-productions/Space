@@ -1,0 +1,6 @@
+{
+  "name": "Void Ledger: Neon Frontiers",
+  "description": "A turn-based cyberpunk space trading RPG with procedural galaxies, deep crew management, faction politics, and tactical ship combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
